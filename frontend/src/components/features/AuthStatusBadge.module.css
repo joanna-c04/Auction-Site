@@ -1,0 +1,35 @@
+.authStatusBadge {
+    font-size: 14px;
+}
+
+.authenticBadge {
+    background-color: #d4edda;
+    display: inline-block;
+    color: #155724;
+    padding: 5px 10px;
+    border-radius: 5px; /* Rounded corners */
+}
+
+.unknownBadge {
+    background-color: #ffc3c8;
+    display: inline-block;
+    color: #721c24;
+    padding: 5px 10px;
+    border-radius: 5px; /* Rounded corners */
+}
+
+.pendingBadge {
+    background-color: #fff3cd;
+    display: inline-block;
+    color: #856404;
+    padding: 5px 10px;
+    border-radius: 5px; /* Rounded corners */
+}
+
+.loadingBadge {
+    background-color: #e2e3e5; /* Light grey background */
+    display: inline-block;
+    color: #6c757d; /* Dark grey text */
+    padding: 5px 10px;
+    border-radius: 5px; /* Rounded corners */
+}

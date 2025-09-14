@@ -1,0 +1,134 @@
+.container {
+  display: grid;
+  margin: 0px auto;
+  max-width: 1300px;
+  padding: 20px;
+}
+
+@media (max-width: 1300px) {
+  .container {
+    width: 100%; /* Ensure it is responsive below 1300px */
+  }
+}
+
+.content {
+  display: flex;
+  justify-content: space-between;
+}
+
+.detailsList {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+
+.submit {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.submitBidButton {
+  width: 100%;
+  border-radius: 100px; /* Completely rounded left and right sides */
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+  color: white;
+}
+
+.home {
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.topContainer {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.leftSide {
+  flex: 1;
+  margin-right: 30px; /* Increase the margin-right to add more padding while leftSide and rightSide are next to each other */
+}
+
+.rightSide {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 500px; /* Fixed width for the right side */
+}
+
+.imageContainer {
+  position: relative;
+  width: 100%;
+  padding-top: 100%; /* This makes the container square */
+  overflow: hidden;
+  background-color: rgb(233, 233, 233);
+  border-radius: 10px; /* Adjust the value to round out the edges */
+}
+
+.imageContainer img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.placeholder {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f0f0f0;
+  border-radius: 10px; /* Adjust the value to round out the edges */
+}
+
+.cross {
+  font-size: 2rem;
+  color: #ccc;
+}
+
+@media (max-width: 800px) {
+  .topContainer {
+    flex-direction: column;
+  }
+
+  .leftSide {
+    margin-right: 0;
+    margin-bottom: 20px;
+  }
+
+  .rightSide {
+    max-width: none; /* Remove fixed width */
+  }
+}
+
+.winnerCard {
+  margin: 20px 0;
+  padding: 15px;
+  border: 2px solid #28a745;
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.loserCard {
+  background-color: #f8d7da;
+  border: 2px solid #ac3944;
+  color: #882b34;
+  margin-bottom: 20px;
+  padding: 15px;
+  border-radius: 5px;
+}

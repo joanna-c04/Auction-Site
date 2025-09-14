@@ -1,0 +1,61 @@
+.customModal {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+  border-radius: 10px;
+}
+
+[data-theme="light"] {
+  .modal {
+    color: #130901;
+    background-color: #69380a4f;
+  }
+  .modalHeader {
+    background-color: #aa7f56;
+  }
+}
+
+[data-theme="dark"] {
+  .modal {
+    background-color: #25170f;
+  }
+  .modalTitle {
+    color: #fff;
+  }
+  .modalHeader {
+    background-color: #46220e;
+  }
+}
+
+.formGroup {
+  margin-bottom: 15px;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.formGroup input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.error {
+  color: red;
+  margin-top: 10px;
+}
+
+.submitButton {
+  width: 100%;
+  padding: 10px;
+
+  color: white;
+  border: none;
+  border-radius: 100px; /* Round out the left and right edges */
+  cursor: pointer;
+}

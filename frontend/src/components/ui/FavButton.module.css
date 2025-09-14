@@ -1,0 +1,9 @@
+.iconButton {
+  background: none;
+  color: black;
+  transition: transform 0.2s ease;
+}
+
+.iconButton:hover {
+  transform: scale(1.1);
+}

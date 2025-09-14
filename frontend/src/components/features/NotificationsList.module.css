@@ -1,0 +1,57 @@
+[data-theme="light"] {
+  .notificationsContainer {
+    background-color: #c7834417;
+    border: 1px solid #311807;
+  }
+
+  .notificationsContainer h2 {
+    color: #333;
+  }
+
+  .notification {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    color: #333;
+  }
+}
+
+[data-theme="dark"] {
+  .notificationsContainer {
+    background-color: #c46b184d;
+    border: 1px solid #1b0c01;
+  }
+
+  .notificationsContainer h2 {
+    color: #fff7ed;
+  }
+
+  .notification {
+    background-color: #2b1a0ccb;
+    border: 1px solid #ffffff;
+    color: #333;
+  }
+}
+
+.notificationsContainer {
+  padding: 20px;
+  border-radius: 5px;
+  width: 50vw;
+  margin: 2rem auto;
+}
+
+.notificationsContainer h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.notification {
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  font-size: 16px;
+}
+
+.notification:last-child {
+  margin-bottom: 0;
+}

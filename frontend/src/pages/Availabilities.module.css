@@ -1,0 +1,127 @@
+/* Main Page */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.title {
+  text-align: center;
+}
+
+/* Horizontal scrollable cards */
+.cardScroll {
+  display: flex;
+  overflow-x: auto;
+  gap: 20px;
+  padding: 40px;
+  margin-bottom: 2.5%;
+}
+
+.card {
+  min-width: 200px;
+  background-color: rgba(201, 201, 201, 0.288);
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  flex-shrink: 0;
+}
+
+.date {
+  font-weight: bold;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+/* Time slots */
+.slotList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Switch toggle for time slots */
+.switchWrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  font-size: 1.25rem;
+}
+
+.switchInput {
+  display: none;
+}
+
+.switchTrack {
+  width: 40px;
+  height: 20px;
+  border-radius: 999px;
+  background-color: red;
+  position: relative;
+  transition: background-color 0.3s;
+}
+
+.switchBall {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  background-color: white;
+  border-radius: 50%;
+  transition: transform 0.3s;
+}
+
+.available {
+  background-color: green;
+}
+
+.available .switchBall {
+  transform: translateX(20px);
+}
+.unavailable {
+  background-color: red;
+}
+
+.unavailable .switchBall {
+  transform: translateX(0);
+}
+
+.slotLabel {
+  min-width: 70px;
+}
+
+.statusText {
+  font-size: 1rem;
+  font-weight: 500;
+  margin-left: 4px;
+}
+
+/* Weekly unavailability */
+.absenceToggle {
+  margin: 30px 0 20px;
+  padding: 15px 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f8f9fa;
+}
+
+.absenceLabel {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  display: block;
+  color: #333;
+}
+
+.switchRow {
+  display: flex;
+  align-items: center;
+}
+
+.toggleSwitch {
+  font-size: 0.95rem;
+  color: #444;
+}

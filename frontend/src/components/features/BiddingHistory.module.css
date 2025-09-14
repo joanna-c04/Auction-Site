@@ -1,0 +1,14 @@
+.tableContainer {
+  overflow: hidden; /* Ensure the rounded corners are visible */
+}
+
+.table {
+  border-collapse: separate; /* Ensure the border-radius is applied to all corners */
+  border-radius: 10px; /* Apply rounded corners to the table */
+  border: 1px solid lightgrey; /* Make the outer border black and 1px thick */
+}
+
+.table th,
+.table td {
+  border: none; /* Make the inner borders invisible */
+}

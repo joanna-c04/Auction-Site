@@ -1,0 +1,20 @@
+.container {
+  width: 100vw;
+  padding: 2rem;
+}
+
+.buttonGroup {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem; /* equivalent to Bootstrap's gap-3 */
+  width: 100%;
+}
+
+.responsiveButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-grow: 1;
+  min-width: 200px;
+}

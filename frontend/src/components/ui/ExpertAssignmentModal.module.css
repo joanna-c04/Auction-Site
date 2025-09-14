@@ -1,0 +1,52 @@
+.customModal {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+  border-radius: 10px;
+}
+
+[data-theme="light"] {
+  .modal {
+    color: #130901;
+    background-color: #69380a4f;
+  }
+  .modalHeader {
+    background-color: #aa7f56;
+  }
+}
+
+[data-theme="dark"] {
+  .modal {
+    background-color: #25170f;
+  }
+  .modalTitle {
+    color: #fff;
+  }
+  .modalHeader {
+    background-color: #46220e;
+  }
+}
+
+.filterSection {
+  display: flex;
+  flex-direction: row;
+  gap: 2px;
+  justify-content: space-between;
+}
+
+.filterButtons {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.button {
+  margin-top: 1rem;
+  margin-left: auto;
+  width: fit-content;
+}
+
+.table {
+  margin-top: 2rem;
+}

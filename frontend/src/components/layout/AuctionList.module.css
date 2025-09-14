@@ -1,0 +1,149 @@
+.auctionContainer {
+    width: 100%;
+    /*
+    background-color: rgb(101, 131, 196);
+    */
+    padding: 2% 0;
+}
+
+@media (min-width: 1368px) {
+    .auctionContainer {
+        width: 1368px;
+        margin: 0 auto; /* Center the container */
+    }
+}
+
+.title {
+    text-align: center;
+}
+
+.cardHolder {
+    padding: 0;
+    width: 250px;
+    height: fit-content;
+    flex: 0 0 auto;
+    margin: 20px;
+}
+
+.cardBody {
+    border-radius: 8px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2),
+        0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    padding: 3%;
+    margin: 0;
+    margin-bottom: 10%;
+    width: fit-content;
+    height: fit-content;
+}
+
+.cardImage img {
+    height: 200px;
+    width: 250px;
+    border-radius: 8px 8px 8px 8px;
+    margin-bottom: 5px;
+}
+
+.placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 250px;
+    width: 300px;
+    border: 1px solid rgba(0, 0, 0, 0.19);
+    border-radius: 8px 8px 8px 8px;
+    margin-bottom: 5px;
+}
+
+.cross {
+    font-size: 2rem;
+    color: black;
+}
+
+.cardHeading {
+    font-size: 1.5em;
+    font-weight: 500;
+    text-align: center;
+}
+
+.cardDescription {
+    font-size: 1em;
+    padding-bottom: 20px;
+    width: 250px;
+    height: 80px;
+    text-align: left;
+    padding: 1% 0;
+}
+
+.cardDescription::first-letter {
+    text-transform: uppercase;
+}
+
+.usernameText {
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.timeText {
+    margin-bottom: 10px;
+}
+
+.buttonContainer {
+    width: 250px;
+    display: flex;
+    gap: 10px;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.cardDetailsButton, .cardFavButton {
+    font-size: 1em;
+    background-color: rgba(46, 46, 46, 0.289);
+    border-radius: 5px;
+}
+
+.cardDetailsButton:hover, .cardFavButton:hover {
+    background-color: rgba(46, 46, 46, 0.092);
+}
+
+.cardDetailsButton {
+    width: 175px;
+}
+
+.cardFavButton {
+    width: 65px;
+}
+
+.empty {
+    font-weight: 600;
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+.cardWidth {
+    width: 300px;
+    flex: 0 0 auto; /* Prevent the cards from shrinking or growing */
+}
+
+.auctionCard {
+    position: relative;
+    width: 100%;
+    padding-top: 155%; /* 1 to 1.55 ratio */
+}
+
+.auctionCardContent {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.auctionTitle {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    width: 100%;
+}
+
+
+

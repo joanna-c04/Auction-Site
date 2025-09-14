@@ -1,0 +1,97 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Light theme */
+  --bg-color: #f7eee6;
+  --text-color: #160a02;
+  --link-hover: #747bff;
+  --navbar-bg: #9c6c44;
+  --button-bg: #ce9b62;
+}
+
+/* Dark theme */
+[data-theme="dark"] {
+  --bg-color: #291a0d;
+  --text-color: #f7ebdf;
+  --link-hover: #aaaaff;
+  --navbar-bg: #55371e;
+  --button-bg: #9c5f2d;
+}
+
+/* Link styling */
+[data-theme="dark"] {
+  a {
+    color: #f6f6ee !important; /* Ensure it overrides Bootstrap's nav-link */
+    font-size: 1.25rem;
+  }
+
+  .dropdown-item {
+    color: #282a36 !important;
+  }
+
+  .offcanvas {
+    background-color: #291a0d !important;
+  }
+
+  .offcanvas-title,
+  .btn-close {
+    color: #f6f6ee !important;
+  }
+}
+
+[data-theme="light"] {
+  a {
+    color: #000000c2 !important; /* Ensure it overrides Bootstrap's nav-link */
+    font-size: 1.25rem;
+  }
+
+  .dropdown-item {
+    color: #282a36 !important;
+  }
+}
+
+/* Global body styling */
+body {
+  margin: 0;
+  display: flex;
+  min-width: 320px;
+  min-height: 100vh;
+  width: 100vw;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: var(--button-bg);
+  cursor: pointer;
+  transition: border-color 0.25s;
+  color: var(--text-color);
+}
+
+button:hover {
+  border-color: #cecece;
+}
+
+/* Button styling for accessibility */
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+/* Form styling */
+.accIn {
+  width: 20%;
+  min-width: 250px;
+}

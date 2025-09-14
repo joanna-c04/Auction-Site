@@ -1,0 +1,233 @@
+/*  Sidebar styling for small screen sizes */
+.mobileWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 0 1rem;
+}
+
+/* Hamburger icon for small screen */
+.sidebarToggle {
+  background: none;
+  position: absolute;
+  left: 1rem;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  margin: 0;
+  padding: 0;
+}
+
+.sidebar {
+  padding: 2rem;
+}
+
+/* Search bar layout within sidebar */
+.searchBarSide {
+  display: flex;
+  margin-top: 10%;
+}
+
+/* Search bar layout for large screen*/
+.searchBar {
+  display: flex;
+  margin: 0 2.5%;
+  width: 20vw;
+}
+
+.searchButton {
+  border: 3px solid #087c12;
+  background-color: #ffffff;
+  padding: 10px 10px;
+  border-radius: 7px;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.searchButton:hover {
+  border-color: #a3fd91;
+  background-color: #194b05;
+}
+
+/* Defines small screen size and its title layout*/
+@media (max-width: 991px) {
+  .title {
+    position: absolute;
+    transform: translateX(17%);
+    margin: 0;
+    white-space: nowrap;
+  }
+
+  .mobileWrapper {
+    justify-content: space-between;
+    display: flex;
+    width: 100%;
+    height: 10vh;
+    padding: 0 1rem;
+  }
+
+  .sidebarToggle {
+    left: 1rem;
+  }
+
+  .login {
+    display: flex;
+    position: absolute;
+    right: 1rem;
+  }
+}
+
+/* Defines large screen size*/
+@media (min-width: 992px) {
+  /* Hide hamburger icon in large screen */
+  .sidebarToggle {
+    display: none;
+  }
+
+  .mobileWrapper {
+    width: auto;
+  }
+}
+
+.title {
+  font-weight: bold;
+  margin: 2rem 0;
+}
+
+/* Main navigation layout */
+.navbar {
+  border-bottom: 1px solid #e0e0e0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 0.5rem 1rem;
+  margin: 0;
+  width: 100%;
+}
+
+/* Styling for group of items */
+.navGroup {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Stying for nav link containers */
+.navItems {
+  display: flex;
+  gap: 1rem;
+}
+
+/* Styling for individual links */
+.navLink {
+  white-space: nowrap;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.login {
+  display: flex;
+  align-items: center;
+}
+
+/* Toggle styling on lg navbar */
+.themeToggle {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 1 5%;
+}
+
+.toggleTrack {
+  position: relative;
+  width: 70px;
+  height: 35px;
+  background-color: #ce8c4f;
+  border-radius: 999px;
+  transition: background-color 0.3s ease;
+}
+
+.toggleThumb {
+  position: absolute;
+  top: 2px;
+  left: 3px;
+  width: 30px;
+  height: 30px;
+  background-color: white;
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+  z-index: 2;
+}
+
+.toggleTrack.dark .toggleThumb {
+  transform: translateX(32px);
+}
+
+.iconLeft,
+.iconRight {
+  position: absolute;
+  top: 45%;
+  transform: translateY(-50%);
+  font-size: 1.2rem;
+  z-index: 1;
+  color: #221102;
+}
+
+.iconLeft {
+  left: 6px;
+}
+
+.iconRight {
+  right: 6px;
+}
+
+/* Theme specific colours */
+[data-theme="dark"] {
+  .title,
+  .navLink,
+  .toggleLabel,
+  .themeIcon {
+    color: #f6f6ee !important;
+  }
+
+  .toggleLabel:hover {
+    color: #e98d3c !important;
+  }
+
+  .navbar,
+  .sidebarHeader {
+    background-color: #55371e;
+  }
+  .title {
+    font-size: 2rem;
+  }
+}
+
+[data-theme="light"] {
+  .navbar,
+  .sidebarHeader {
+    background-color: #9c6c44;
+  }
+  .sidebar {
+    background-color: #f7eee6;
+  }
+  .themeIcon {
+    color: #221102;
+  }
+  .toggleLabel {
+    color: #221102 !important;
+  }
+  .toggleLabel:hover {
+    color: #d37624 !important;
+  }
+  .themeToggle {
+    color: #221102 !important;
+  }
+  .title {
+    font-size: 2rem;
+  }
+}
